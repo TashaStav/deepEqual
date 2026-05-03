@@ -1,0 +1,23 @@
+{
+  "name": "deepequal",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "test": "set NODE_OPTIONS=--experimental-vm-modules && jest"
+},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TashaStav/deepEqual.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/TashaStav/deepEqual/issues"
+  },
+  "homepage": "https://github.com/TashaStav/deepEqual#readme",
+  "description": "",
+  "devDependencies": {
+    "jest": "^30.3.0"
+  }
+}
